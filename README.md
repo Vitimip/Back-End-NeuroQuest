@@ -65,5 +65,5 @@ Esta API RESTful em **Spring Boot 3 (Java 17)** registra e consulta as interaç�
 
 ## 5. Como Executar os Testes Unitários (JUnit 5)
 ```bash
-mvn test
+.\mvnw test
 ```
